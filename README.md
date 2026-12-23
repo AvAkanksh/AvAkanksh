@@ -1,87 +1,236 @@
-
-<h1 align="center">Hi 👋, I'm Akanksh AV</h1>
-<h3 align="center">I am a PASSIONATE Learner</h3>
-<br>
-
-<div align="center">👉👉👉<a href="https://avakanksh.pp.ua" target="_blank" ><img src="https://www.avakanksh.pp.ua/images/logo-dark.png" width="100px"></a>👈👈👈</div>
-<h3 align="center">Profile Views</h3>
-<p align="center" >
-  <img src="https://komarev.com/ghpvc/?username=avakanksh&color=blue" />
-  <br>
-  <!-- <img src="https://profile-counter.glitch.me/AvAkanksh/count.svg" />   -->
-  <img src="https://raw.githack.com/AvAkanksh/AvAkanksh/output/github-contribution-grid-snake-dark.svg">
-</p>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=avakanksh&theme=onedark&no-bg=true&no-frame=true&column=7" alt="avakanksh" /></a> </p>
-
-- 🌱 I’m currently learning **React**
-- 🔥 Loves Exploring Operating Systems.
-- 🍾 Always open for discussion.
-- 📫 How to reach me **ee18b002@iittp.ac.in , avakanksh1@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-<a href="https://linkedin.com/in/av-akanksh" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Akanksh" height="30" width="40" /></a>
-<a href="https://kaggle.com/avakanksh1" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/kaggle/kaggle-ar21.svg" alt="adugani vanjari akanksh" height="30" width="40" /></a>
-</p>    
-
-
-### 🛠 &nbsp;Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
-![Jupyter Notebook](https://img.shields.io/badge/-Jupyter%20Notebook-05122A?style=flat&logo=jupyter&logoColor=F37626)&nbsp;
-![Alacrity](https://img.shields.io/badge/alacritty-F46D01?style=for-the-badge&logo=alacritty&logoColor=white)&nbsp;
-![Tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white)&nbsp;
-![Fish](https://img.shields.io/badge/fish-4AAE46?style=for-the-badge&logo=fish&logoColor=white)&nbsp;
-![Starship](https://img.shields.io/badge/starship-DD0B78?style=for-the-badge&logo=starship&logoColor=white)&nbsp;
-![GNU BASH](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql&logoColor=4479A1)&nbsp;
-![Mongo DB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-![Tensorflow](https://img.shields.io/badge/Tensorflow-fe7e01?style=for-the-badge&logo=tensorflow&logoColor=white)&nbsp;
-![Selenium](https://img.shields.io/badge/Selenium-01b500?style=for-the-badge&logo=selenium&logoColor=white)&nbsp;
-![Scikit_learn](https://img.shields.io/badge/scikit%20learn-f99a37?style=for-the-badge&logo=scikit-learn&logoColor=white)&nbsp;
-![PyTorch](https://img.shields.io/badge/pytorch-e3482b?style=for-the-badge&logo=pytorch&logoColor=white)&nbsp;
-![OpenCV](https://img.shields.io/badge/opencv-0001fe?style=for-the-badge&logo=opencv&logoColor=white)&nbsp;
-![Arduino](https://img.shields.io/badge/arduino-19979c?style=for-the-badge&logo=arduino&logoColor=white)&nbsp;
-
-### 👽 Operating systems used
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![UBUNTU](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)&nbsp;
-![KaliLinux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)&nbsp;
-![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)&nbsp;
-![Manjaro](https://img.shields.io/badge/manjaro-35BF5C?style=for-the-badge&logo=manjaro&logoColor=white)&nbsp;
-![Elmentary os](https://img.shields.io/badge/Elementary%20OS-64BAFF?style=for-the-badge&logo=elementary&logoColor=white)&nbsp;
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)&nbsp;
-![EndeavourOs](https://img.shields.io/badge/EndeavourOs-7e3ebe?style=for-the-badge&logo=endeavouros&logoColor=white)
-
-### 🖊️ Text Editors used
-
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?&style=for-the-badge&logo=vim&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+<!--
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │  Every visual on this page is a hand-built SVG living in ./assets.   │
+  │  scripts/build_static.py  → hero, fetch card, project cards, footer  │
+  │  scripts/build_stats.py   → live telemetry (refreshed by Actions)    │
+  └──────────────────────────────────────────────────────────────────────┘
+-->
 
 <div align="center">
-<a href="https://github.com/avakanksh"><img align="center" src="profile/stats.svg" alt="Akanksh's github stats" /></a>
-<br>
-<br>
-<a href="https://github.com/avakanksh/"><img align="center" src="profile/top-langs.svg" alt="top languages used" width="400" /></a> 
-<br>
-<br>  
-  
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=AvAkanksh&theme=blueberry_duo&stroke=00DD0A&currStreakNum=FFE20F&background=000000&border=DD272700&ring=00DD36&fire=FF8B00&sideNums=DDD90B)
+<a href="https://avakanksh.pp.ua">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Akanksh AV — quant researcher · low-latency C++ · ML × market microstructure" src="./assets/hero-dark.svg" width="100%">
+  </picture>
+</a>
 
-  
+<br>
+
+<a href="https://avakanksh.pp.ua"><img src="https://img.shields.io/badge/portfolio-avakanksh.pp.ua-FFB020?style=for-the-badge&labelColor=0A0E13&logo=googlechrome&logoColor=FFB020" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/av-akanksh"><img src="https://img.shields.io/badge/linkedin-av--akanksh-FFB020?style=for-the-badge&labelColor=0A0E13&logo=linkedin&logoColor=FFB020" alt="LinkedIn"></a>
+<a href="https://x.com/AvAkanksh"><img src="https://img.shields.io/badge/x-@AvAkanksh-FFB020?style=for-the-badge&labelColor=0A0E13&logo=x&logoColor=FFB020" alt="X"></a>
+<a href="https://kaggle.com/avakanksh1"><img src="https://img.shields.io/badge/kaggle-avakanksh1-FFB020?style=for-the-badge&labelColor=0A0E13&logo=kaggle&logoColor=FFB020" alt="Kaggle"></a>
+<a href="mailto:avakanksh1@gmail.com"><img src="https://img.shields.io/badge/mail-avakanksh1-FFB020?style=for-the-badge&labelColor=0A0E13&logo=gmail&logoColor=FFB020" alt="Email"></a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=avakanksh&label=PROFILE%20VIEWS&color=FFB020&style=flat-square&labelColor=0A0E13" alt="profile views">
+<img src="https://img.shields.io/github/followers/AvAkanksh?label=FOLLOWERS&style=flat-square&color=FFB020&labelColor=0A0E13" alt="followers">
+<img src="https://img.shields.io/badge/STATUS-open%20to%20quant%20%2F%20systems%20roles-3FD07A?style=flat-square&labelColor=0A0E13" alt="status">
+
 </div>
-<br> 
-<hr>
+
 <br>
 
-### Show some ❤️ by starring some of the repositories!
+<!-- ───────────────────────────────────────────── 01 · whoami -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg">
+  <img alt="01 // whoami" src="./assets/section-about-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fetch-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/fetch-light.svg">
+  <img alt="fastfetch: Manjaro Linux · MS by Research @ IIT Bombay (CMInDS, '27) · B.Tech EE @ IIT Tirupati ('22) · zsh + starship · Hyprland · C++20 / Python / JAX / PyTorch / DuckDB" src="./assets/fetch-dark.svg" width="100%">
+</picture>
+
+```cpp
+// I write software the way trading systems want it: measured first, then made fast.
+struct alignas(64) Akanksh {
+    const char* now      = "MS by Research · CMInDS · IIT Bombay ('27)";
+    const char* before   = "B.Tech Electrical Engineering · IIT Tirupati ('22)";
+    const char* obsessed = "market microstructure, vol surfaces, lock-free data structures";
+    const char* believes = "a benchmark without a correctness oracle is just a random number";
+    const char* ask_me   = "linux rices, C++ codegen, options math, ML interviews";
+};
+```
+
+<br>
+
+<!-- ───────────────────────────────────────────── 02 · featured builds -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg">
+  <img alt="02 // featured builds" src="./assets/section-projects-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/AvAkanksh/tick-ops"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-tick-ops-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-tick-ops-light.svg">
+    <img alt="tick-ops: Arrow + Parquet + DuckDB tick-research stack benchmarked against pandas, Polars, ClickHouse and QuestDB" src="./assets/card-tick-ops-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/AvAkanksh/lock-free-mpmc-queue"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-mpmc-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-mpmc-light.svg">
+    <img alt="lock-free-mpmc-queue: C++20 Vyukov MPMC ring, p50 0.37µs, p99 −99.97% vs mutex" src="./assets/card-mpmc-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/AvAkanksh/derivatives-pricing-and-volatility-research-platform"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-derivs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-derivs-light.svg">
+    <img alt="derivatives-pricing: JAX pricing engine with Black–Scholes, trees, Crank–Nicolson PDE, SVI and Dupire local vol" src="./assets/card-derivs-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/AvAkanksh/ecpp"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ecpp-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ecpp-light.svg">
+    <img alt="ecpp: Effective C++ reworked for the HFT hot path" src="./assets/card-ecpp-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://avakanksh.pp.ua/learnml/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-learnml-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-learnml-light.svg">
+    <img alt="learnml: ML interview field guide, 406 topics across 7 domains" src="./assets/card-learnml-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/AvAkanksh/r-aloud"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-raloud-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-raloud-light.svg">
+    <img alt="r-aloud: local neural text-to-speech browser extension for Chrome and Firefox" src="./assets/card-raloud-dark.svg" width="49%">
+  </picture></a>
+</p>
+
+<details>
+<summary><b>❯ ls ~/lab --more</b> &nbsp;<sub>side quests, experiments & things that taught me something</sub></summary>
+<br>
+
+| repo | what it is | stack |
+|:--|:--|:--|
+| [**mpv-youtube-search**](https://github.com/AvAkanksh/mpv-youtube-search) | search & play YouTube videos / playlists without leaving mpv | `Lua` `yt-dlp` |
+| [**abacus_app**](https://github.com/AvAkanksh/abacus_app) | *Abacus Quest* — a playful soroban trainer for kids, first bead → Grand Master | `Flutter` `Dart` |
+| [**TSNPaper**](https://avakanksh.github.io/TSNPaper/) | interactive simulations accompanying a quantum-mechanics research paper | `JavaScript` `p5.js` |
+| [**Projective Composition of Diffusion Models**](https://github.com/AvAkanksh/Mechanisms-of-Projective-Composition-of-Diffusion-Models-Blog) | blog explainer on the mechanisms of projective composition in diffusion models | `HTML` `ML` |
+| [**ML_Algorithms_From_Scratch**](https://github.com/AvAkanksh/ML_Algorithms_From_Scratch) | KNN, linear regression with a hand-rolled Adam & friends, built from first principles | `Python` `PyTorch` |
+| [**Medical-Imaging-Course-Project**](https://github.com/AvAkanksh/Medical-Imaging-Course-Project) | re-implementation of BiO-Net (bi-directional O-shaped U-Net) for segmentation | `Python` `Deep Learning` |
+| [**simple-tcp-chat-room-in-python**](https://github.com/AvAkanksh/simple-tcp-chat-room-in-python) | a multi-client chat room straight on raw TCP sockets | `Python` `sockets` |
+| [**My-Python-Codes**](https://github.com/AvAkanksh/My-Python-Codes) | a drawer of scrapers & automations written for fun | `Python` `automation` |
+
+</details>
+
+<br>
+
+<!-- ───────────────────────────────────────────── 03 · toolkit -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg">
+  <img alt="03 // toolkit" src="./assets/section-stack-dark.svg" width="100%">
+</picture>
+
+<div align="center">
+
+<sub><code>LANGUAGES</code></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,c,py,ts,js,lua,dart,java,bash,rust&theme=light&perline=10">
+  <img alt="C++, C, Python, TypeScript, JavaScript, Lua, Dart, Java, Bash, Rust" src="https://skillicons.dev/icons?i=cpp,c,py,ts,js,lua,dart,java,bash,rust&theme=dark&perline=10">
+</picture>
+
+<sub><code>ML · QUANT · DATA</code></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,redis,kafka&theme=light&perline=10">
+  <img alt="PyTorch, TensorFlow, scikit-learn, OpenCV, PostgreSQL, MySQL, MongoDB, Redis, Kafka" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,redis,kafka&theme=dark&perline=10">
+</picture>
+<br>
+<img src="https://img.shields.io/badge/JAX-0A0E13?style=flat-square&logo=google&logoColor=FFB020" alt="JAX">
+<img src="https://img.shields.io/badge/DuckDB-0A0E13?style=flat-square&logo=duckdb&logoColor=FFB020" alt="DuckDB">
+<img src="https://img.shields.io/badge/Polars-0A0E13?style=flat-square&logo=polars&logoColor=FFB020" alt="Polars">
+<img src="https://img.shields.io/badge/Apache%20Arrow-0A0E13?style=flat-square&logo=apache&logoColor=FFB020" alt="Apache Arrow">
+<img src="https://img.shields.io/badge/ClickHouse-0A0E13?style=flat-square&logo=clickhouse&logoColor=FFB020" alt="ClickHouse">
+<img src="https://img.shields.io/badge/QuestDB-0A0E13?style=flat-square&logo=databricks&logoColor=FFB020" alt="QuestDB">
+<img src="https://img.shields.io/badge/pandas-0A0E13?style=flat-square&logo=pandas&logoColor=FFB020" alt="pandas">
+<img src="https://img.shields.io/badge/NumPy-0A0E13?style=flat-square&logo=numpy&logoColor=FFB020" alt="NumPy">
+<img src="https://img.shields.io/badge/Jupyter-0A0E13?style=flat-square&logo=jupyter&logoColor=FFB020" alt="Jupyter">
+
+<sub><code>WEB · APPS · INFRA</code></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,django,flutter,docker,cloudflare,githubactions,cmake&theme=light&perline=10">
+  <img alt="React, Node.js, FastAPI, Flask, Django, Flutter, Docker, Cloudflare, GitHub Actions, CMake" src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,django,flutter,docker,cloudflare,githubactions,cmake&theme=dark&perline=10">
+</picture>
+
+<sub><code>DAILY DRIVER</code></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,arch,vim,vscode,git,github,latex&theme=light&perline=10">
+  <img alt="Linux, Arch, Vim, VS Code, Git, GitHub, LaTeX" src="https://skillicons.dev/icons?i=linux,arch,vim,vscode,git,github,latex&theme=dark&perline=10">
+</picture>
+<br>
+<img src="https://img.shields.io/badge/Manjaro-0A0E13?style=flat-square&logo=manjaro&logoColor=3FD07A" alt="Manjaro">
+<img src="https://img.shields.io/badge/Hyprland-0A0E13?style=flat-square&logo=hyprland&logoColor=3CC8D8" alt="Hyprland">
+<img src="https://img.shields.io/badge/zsh-0A0E13?style=flat-square&logo=zsh&logoColor=FFB020" alt="zsh">
+<img src="https://img.shields.io/badge/Starship-0A0E13?style=flat-square&logo=starship&logoColor=FF5C5C" alt="Starship">
+<img src="https://img.shields.io/badge/Ghostty-0A0E13?style=flat-square&logo=ghostty&logoColor=E6EDF3" alt="Ghostty">
+<img src="https://img.shields.io/badge/kitty-0A0E13?style=flat-square&logo=gnometerminal&logoColor=A78BFA" alt="kitty">
+<img src="https://img.shields.io/badge/tmux-0A0E13?style=flat-square&logo=tmux&logoColor=3FD07A" alt="tmux">
+
+</div>
+
+<br>
+
+<!-- ───────────────────────────────────────────── 04 · telemetry -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-stats-light.svg">
+  <img alt="04 // telemetry" src="./assets/section-stats-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="GitHub telemetry: contributions, streaks, stars, contribution graph and language mix — refreshed every 12 hours" src="./assets/stats-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AvAkanksh/AvAkanksh/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AvAkanksh/AvAkanksh/output/github-contribution-grid-snake.svg">
+    <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/AvAkanksh/AvAkanksh/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+<br>
+
+<!-- ───────────────────────────────────────────── 05 · connect -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-connect-light.svg">
+  <img alt="05 // open a socket" src="./assets/section-connect-dark.svg" width="100%">
+</picture>
+
+```bash
+$ nc akanksh 443
+> quant research, low-latency systems, ML x markets → let's talk.
+> found a bug in my benchmark? even better → open an issue.
+> just want to talk linux rices? → my DMs are open.
+```
+
+<div align="center">
+
+<a href="https://avakanksh.pp.ua"><img src="https://img.shields.io/badge/❯%20portfolio-0A0E13?style=for-the-badge&logo=googlechrome&logoColor=FFB020" alt="portfolio"></a>
+<a href="https://linkedin.com/in/av-akanksh"><img src="https://img.shields.io/badge/❯%20linkedin-0A0E13?style=for-the-badge&logo=linkedin&logoColor=FFB020" alt="linkedin"></a>
+<a href="https://x.com/AvAkanksh"><img src="https://img.shields.io/badge/❯%20x.com-0A0E13?style=for-the-badge&logo=x&logoColor=FFB020" alt="x"></a>
+<a href="mailto:avakanksh1@gmail.com"><img src="https://img.shields.io/badge/❯%20mail-0A0E13?style=for-the-badge&logo=gmail&logoColor=FFB020" alt="mail"></a>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="exit 0 — thanks for stopping by" src="./assets/footer-dark.svg" width="100%">
+</picture>
+
+<sub>every visual above is a hand-built SVG — generated by <a href="./scripts">./scripts</a>, refreshed by GitHub Actions. ⭐ a repo if something here was useful.</sub>
+
+</div>
