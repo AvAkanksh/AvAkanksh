@@ -30,7 +30,7 @@ THEMES = {
         "grid": "#16202A",
         "text": "#E6EDF3",
         "muted": "#7D8896",
-        "dim": "#4A5563",
+        "dim": "#6B7685",
         "amber": "#FFB020",
         "amber2": "#FF7A1A",
         "green": "#3FD07A",
@@ -47,8 +47,8 @@ THEMES = {
         "grid": "#ECEFF3",
         "text": "#14181F",
         "muted": "#5B6573",
-        "dim": "#9AA4B1",
-        "amber": "#C27100",
+        "dim": "#7A8594",
+        "amber": "#A85F00",
         "amber2": "#D9480F",
         "green": "#13854A",
         "red": "#D12F2F",
@@ -100,7 +100,8 @@ def _text_chars(svg_body: str) -> set[str]:
 
 def document(width: int, height: int, body: str, css: str = "", title: str = "") -> str:
     chars = _text_chars(body) - {"\n", "\t"}
-    faces = "".join(_font_face(w, chars) for w in WEIGHTS)
+    used = {int(w) for w in re.findall(r'font-weight="(\d+)"', body)} & set(WEIGHTS) | {400}
+    faces = "".join(_font_face(w, chars) for w in sorted(used))
     base_css = (
         "text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,"
         "Menlo,Consolas,monospace;font-variant-ligatures:none;}"

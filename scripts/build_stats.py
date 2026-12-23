@@ -61,11 +61,12 @@ def fetch():
                 days[d["date"]] = d["contributionCount"]
 
     # Last 12 months calendar (exactly what the GitHub profile graph shows).
-    last = gql(
-        """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
+    lastcc = gql(
+        """query($u:String!){user(login:$u){contributionsCollection{totalCommitContributions restrictedContributionsCount contributionCalendar{
         totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}""",
         u=USER,
-    )["user"]["contributionsCollection"]["contributionCalendar"]
+    )["user"]["contributionsCollection"]
+    last = lastcc["contributionCalendar"]
 
     stars, repos, langs, cursor = 0, 0, defaultdict(float), None
     colors = {}
@@ -117,6 +118,7 @@ def fetch():
         "stars": stars,
         "repos": repos,
         "prs": base["pullRequests"]["totalCount"],
+        "commits": lastcc["totalCommitContributions"],
         "followers": base["followers"]["totalCount"],
         "weeks": last["weeks"],
         "langs": sorted(langs.items(), key=lambda kv: -kv[1]),
@@ -127,14 +129,14 @@ def fetch():
 
 
 def render(t, s):
-    W, H = 1280, 372
+    W, H = 1280, 384
     b = [f"<defs>{amber_grad(t)}</defs>", frame(W, H, t, 16)]
     b.append(grid_bg(W, H, t, uid="sg"))
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     b.append(spans(32, 42, [("❯ ", t["amber"], 800), ("gh telemetry ", t["text"], 700),
-                            (f"--user {USER} --since {s['since']}", t["muted"])], size=15))
-    b.append(f'<circle cx="{W - 32 - tw("synced " + now, 11.5) - 14:.1f}" cy="38" r="4" fill="{t["green"]}" class="pulse"/>')
-    b.append(text(W - 32, 42, f"synced {now}", 11.5, t["muted"], 400, "end"))
+                            (f"--user {USER} --since {s['since']}", t["muted"])], size=17))
+    b.append(f'<circle cx="{W - 32 - tw("synced " + now, 14) - 14:.1f}" cy="37" r="4.5" fill="{t["green"]}" class="pulse"/>')
+    b.append(text(W - 32, 42, f"synced {now}", 14, t["muted"], 400, "end"))
 
     # KPI tiles
     kpis = [
@@ -142,25 +144,25 @@ def render(t, s):
         (f"ALL-TIME · SINCE {s['since']}", f"{s['all']:,}", "text"),
         ("ACTIVE DAYS · 12M", f"{s['active']}", "green"),
         ("LONGEST STREAK", f"{s['longest']}d", "cyan"),
-        ("PUBLIC REPOS", f"{s['repos']}", "text"),
+        ("ORIGINAL REPOS", f"{s['repos']}", "text"),
         ("STARS EARNED", f"{s['stars']}", "amber"),
-        ("PULL REQUESTS", f"{s['prs']}", "violet"),
-        ("BEST DAY", f"{s['busiest']}", "red"),
+        ("COMMITS · 12M", f"{s['commits']:,}", "violet"),
+        ("BEST DAY", f"{s['busiest']}", "green"),
     ]
-    tx, ty, tw_, th, gap = 32, 68, 206, 62, 12
+    tx, ty, tw_, th, gap = 32, 68, 206, 66, 12
     for i, (lab, val, col) in enumerate(kpis):
         x = tx + (i % 2) * (tw_ + gap)
         y = ty + (i // 2) * (th + gap)
         b.append(f'<g class="fade" style="animation-delay:{0.1 + i * 0.07:.2f}s">'
                  f'<rect x="{x}" y="{y}" width="{tw_}" height="{th}" rx="10" fill="{t["panel"]}" stroke="{t["border"]}"/>'
-                 f'{text(x + 14, y + 22, lab, 10, t["muted"], 700)}'
-                 f'{text(x + 14, y + 50, val, 24, t[col], 800)}</g>')
+                 f'{text(x + 14, y + 23, lab, 13, t["muted"], 700)}'
+                 f'{text(x + 14, y + 54, val, 27, t[col], 800)}</g>')
 
     # heatmap
     hx, hy = 484, 68
     weeks = s["weeks"][-53:]
     cell, stepx = 11, (W - 32 - hx) / 53
-    b.append(spans(hx, hy + 12, [("CONTRIBUTION GRAPH", t["muted"], 700), ("  · last 12 months", t["dim"])], size=11))
+    b.append(spans(hx, hy + 12, [("CONTRIBUTION GRAPH", t["muted"], 700), ("  · last 12 months", t["dim"])], size=13))
     counts = sorted(d["contributionCount"] for w in weeks for d in w["contributionDays"] if d["contributionCount"])
     q = lambda p: counts[min(len(counts) - 1, int(p * len(counts)))] if counts else 1
     th_ = [q(0.25), q(0.5), q(0.75)]
@@ -170,31 +172,34 @@ def render(t, s):
             return 0
         return 1 + sum(c > v for v in th_)
 
-    top = hy + 40
+    top = hy + 44
     last_month = None
     for wi, w in enumerate(weeks):
         x = hx + wi * stepx
         first = w["contributionDays"][0]["date"]
         m = first[5:7]
-        if m != last_month and w["contributionDays"][0]["weekday"] == 0 and int(first[8:10]) <= 7:
-            b.append(text(x, top - 8, dt.date.fromisoformat(first).strftime("%b"), 10, t["dim"]))
+        lbl = (wi == 0 and int(first[8:10]) <= 20) or (m != last_month and wi > 1 and int(first[8:10]) <= 7)
+        if lbl:
+            b.append(text(x, top - 9, dt.date.fromisoformat(first).strftime("%b"), 12, t["dim"]))
         last_month = m
         for d in w["contributionDays"]:
             y = top + d["weekday"] * stepx
             lv = level(d["contributionCount"])
             b.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell}" height="{cell}" rx="2.5" fill="{t["heat"][lv]}" '
                      f'class="fade" style="animation-delay:{wi * 0.018:.2f}s"><title>{d["date"]}: {d["contributionCount"]}</title></rect>')
-    ly = top + 7 * stepx + 14
-    b.append(text(hx, ly, "less", 10, t["dim"]))
+    ly = top + 7 * stepx + 18
+    b.append(text(hx, ly, "less", 12, t["dim"]))
     for i, c in enumerate(t["heat"]):
-        b.append(f'<rect x="{hx + 36 + i * 15}" y="{ly - 9}" width="11" height="11" rx="2.5" fill="{c}"/>')
-    b.append(text(hx + 36 + 5 * 15 + 4, ly, "more", 10, t["dim"]))
+        b.append(f'<rect x="{hx + 40 + i * 15}" y="{ly - 10}" width="11" height="11" rx="2.5" fill="{c}"/>')
+    b.append(text(hx + 40 + 5 * 15 + 4, ly, "more", 12, t["dim"]))
 
     # languages
     langs = s["langs"][:6]
     total = sum(v for _, v in langs) or 1
-    lyy = 268
-    b.append(spans(hx, lyy, [("LANGUAGE MIX", t["muted"], 700), ("  · public repos, √bytes-weighted", t["dim"])], size=11))
+    lyy = 288
+    b.append(spans(hx, lyy, [("LANGUAGE MIX", t["muted"], 700), ("  · original public repos, by size", t["dim"])], size=13))
+    pal = [t["amber"], t["cyan"], t["green"], t["violet"], t["red"], t["amber2"]]
+    s["colors"] = {n: pal[i] for i, (n, _) in enumerate(langs)}
     bx, bw = hx, W - 32 - hx
     x = bx
     b.append(f'<clipPath id="lb"><rect x="{bx}" y="{lyy + 12}" width="{bw}" height="12" rx="6"/></clipPath><g clip-path="url(#lb)">')
@@ -207,9 +212,9 @@ def render(t, s):
     colw = bw / 3
     for i, (n, v) in enumerate(langs):
         x = bx + (i % 3) * colw
-        y = lyy + 48 + (i // 3) * 24
+        y = lyy + 52 + (i // 3) * 26
         b.append(f'<circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{s["colors"][n]}"/>')
-        b.append(spans(x + 16, y, [(n, t["text"], 700), (f"  {v / total * 100:.1f}%", t["muted"])], size=12))
+        b.append(spans(x + 16, y, [(n, t["text"], 700), (f"  {v / total * 100:.1f}%", t["muted"])], size=14))
     return document(W, H, "".join(b), BASE_CSS, f"GitHub telemetry for {USER}")
 
 
